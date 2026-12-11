@@ -24,6 +24,9 @@ Arduino-ESP32 2.0.17 on ESP-IDF v4.4.7).
 | WiFiManager | 2.0.17 | MIT | Copyright (c) 2015 tzapu | `licenses/WiFiManager-MIT.txt` |
 | LovyanGFX (colour models only) | 1.1.16 | FreeBSD, with MIT/BSD parts from Adafruit and others listed in its licence file | Copyright (c) lovyan03 and contributors | `licenses/LovyanGFX.txt` |
 | JPEGDEC (progressive JPEG covers) | 1.8.4 | Apache License 2.0 | Copyright 2020 BitBank Software, Inc. | `licenses/JPEGDEC-Apache-2.0.txt` |
+| PNGdec (PNG covers, V4 only) | 1.1.6 | Apache License 2.0 | Copyright 2021 BitBank Software, Inc. | `licenses/PNGdec-Apache-2.0.txt` |
+| zlib (inflate, bundled in PNGdec) | 1.2.11 | zlib License | Copyright (C) 1995-2017 Jean-loup Gailly and Mark Adler | `licenses/zlib.txt` |
+| stb_image (JPEG covers, V4 only) | 2.30 | MIT or Public Domain (Unlicense), at your choice | Copyright (c) 2017 Sean Barrett | `licenses/stb_image-MIT-or-PD.txt` |
 
 ## Fonts compiled into the firmware
 
